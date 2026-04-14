@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+scrapetube
+youtube-transcript-api
+langchain
+langchain-google-genai
+langgraph
+python-dotenv
